@@ -36,14 +36,6 @@ variables:
     EndUserLanguage: linked string
         source: @MessagingSession.EndUserLanguage
         description: "This variable may also be referred to as MessagingSession EndUserLanguage"
-    Email: linked string
-        label: "Email"
-        source: @MessagingSession.Email__c
-        description: "This variable may also be referred to as MessagingSession Email__c"
-    Username: linked string
-        label: "Username"
-        source: @MessagingSession.Username__c
-        description: "This variable may also be referred to as MessagingSession Username__c"
     VerifiedCustomerId: mutable string
         description: "This variable may also be referred to as VerifiedCustomerId"
         visibility: "Internal"
